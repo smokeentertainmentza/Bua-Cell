@@ -1,0 +1,7 @@
+[build]
+  command = "unzip -q Bua-Cell-Netlify.zip -d site && npm ci --prefix site"
+  publish = "site/public"
+  functions = "site/netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
